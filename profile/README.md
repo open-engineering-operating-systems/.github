@@ -2,6 +2,8 @@
 
 Operating systems for engineering applications.
 
+![Open Engineering Operating Systems hero-banner](./hero-banner.png)
+
 Open Engineering Operating Systems is part of the Open Engineering ecosystem.
 
 Its mission is to provide the runtime environments in which engineering applications live, execute, communicate, and evolve.
